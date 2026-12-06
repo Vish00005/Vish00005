@@ -18,7 +18,7 @@
 
 **Languages & Core**
 
-![JavaScript](https://skillicons.dev/icons?i=js,python,java,c,php)
+![JavaScript](https://skillicons.dev/icons?i=js,python,java,c)
 
 **Frontend**
 
@@ -26,7 +26,7 @@
 
 **Backend & Databases**
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql)
 
 **Tools & Deployment**
 
@@ -39,12 +39,6 @@
 | **[Delta Institute](https://github.com/your-username/delta-institute)** | Tuition management system | MERN, JWT |
 | **[EcoBin](https://github.com/your-username/ecobin)** | E-waste bin management with Google Maps integration | MERN, Google Maps API, JWT |
 | **[POS Cafe](https://github.com/your-username/pos-cafe)** | Cafe point-of-sale with Razorpay payments and role-based access control | MERN, Razorpay, RBAC |
-| **[AI-Powered Adaptive Mock Interview & Performance Analyzer](https://github.com/your-username/mock-interview)** | Adaptive mock interviews with performance analysis and a downloadable PDF report | FastAPI, React, Gemini 2.5 Flash |
-| **[Dual-Layer Secure Transmission](https://github.com/your-username/stego-app)** | Encrypts text with AES-256-GCM, then hides it using invisible zero-width Unicode steganography | React, Vite, Web Crypto API, PBKDF2 |
-| **[SCOPE](https://github.com/your-username/scope)** | Product analyzer using multilingual OCR (English, Hindi, Gujarati) and CLIP-based scoring | Python, EasyOCR, CLIP |
-| **[Energy Saving Home Automation](https://github.com/your-username/home-automation)** | Arduino-based system that cuts power use with motion, light and temperature sensing | Arduino Uno, PIR, LDR, LM35, Relay |
-| **[Lead Hunter Agent](https://github.com/your-username/lead-hunter)** | n8n workflow that finds local businesses without websites and scores them with AI | n8n, Apify, Gemini |
-| **[Code Complexity Analyzer](https://github.com/your-username/code-complexity-analyzer)** | Analyzes the complexity of C source code | C |
 
 > Most MERN projects are deployed on **Vercel** and **Render**.
 
