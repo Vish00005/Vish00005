@@ -9,9 +9,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech in Computer Engineering (2023–27) at **G H Patel College of Engineering & Technology (CVM University), Anand**, CGPA **8.52 / 10**
-- 💼 Full Stack Developer Intern at **Unified Mentor** (May 2026 – present)
 - 🤖 Former AI & ML Intern at **CodTech IT Solutions** (May – June 2026)
-- 🚀 Founder of **KIKI Web Tech**, building websites for local businesses across Gujarat
 - 🔍 Currently looking for full-stack / MERN opportunities
 
 ## 🛠 Tech Stack
